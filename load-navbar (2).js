@@ -24,7 +24,7 @@ fetch("navbar.html")
     const navLinks = document.querySelectorAll(".nav-links a");
     navLinks.forEach(link => {
       const href = pageName(link.getAttribute("href"));
-      if (href === currentPage) {
+            if (href === currentPage) {
         link.setAttribute("aria-current", "page");
       } else {
         link.removeAttribute("aria-current");
