@@ -18,6 +18,19 @@ fetch("navbar.html")
       window.initNavbar();
     }
 
+    // Compare page names without ".html" so "/menu" and "/menu.html" both match
+    const pageName = name => (name || "index").replace(/\.html$/, "") || "index";
+    const currentPage = pageName(window.location.pathname.split("/").pop());
+    const navLinks = document.querySelectorAll(".nav-links a");
+    navLinks.forEach(link => {
+      const href = pageName(link.getAttribute("href"));
+      if (href === currentPage) {
+        link.setAttribute("aria-current", "page");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+
     // Fade-in AFTER injection
     const navbar = document.querySelector(".navbar");
     if (navbar) navbar.classList.add("visible");

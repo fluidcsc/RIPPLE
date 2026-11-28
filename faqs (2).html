@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ripple Grove Coffee – FAQs</title>
+  <meta name="description" content="Answers to common questions about Ripple Grove Coffee: accessibility, dietary options, Wi-Fi, children and pets, laptops and membership.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,700..900,0..100&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="faqs-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="navbar-container"></div>
+
+  <main id="main-content">
+    <div class="page-section faq-section">
+      <div class="container">
+
+        <header class="page-header">
+          <img class="hero-logo" src="images/logo-icon-purple.png" width="72" height="72" alt="">
+          <p class="eyebrow">Good to know</p>
+          <h1 class="page-title">Frequently asked questions</h1>
+          <p class="page-intro">Tap a question to see the answer. Can't find what you need? <a href="contact.html">Ask us</a>.</p>
+        </header>
+
+        <div class="faq-container">
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Are you LGBTQIA+ and Neurodiverse friendly?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we are Queer and Neurodiverse led and are committed to creating an inclusive environment for all members of our community. We have a gender-neutral toilet.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Do you have accessible facilities?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we have a wheelchair-accessible entrance and toilet. If you have any specific accessibility needs, please get in touch to let us know how we can assist you.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Are children and pets welcome?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, well-behaved children and pets are welcome.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Do you have vegan/vegetarian/non gluten containing ingredient (NGCI) options?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we have a selection of vegan, vegetarian, and non gluten containing ingredient (NGCI) options. If you have any specific dietary requirements, please let us know!</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Do you have Wi-Fi?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes — free Wi-Fi is available throughout the café.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Can I use my laptop and work from the café?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Unfortunately, we do not allow laptops in the café area as there is a dedicated co-working space available within the same venue ran by Collective Space.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              Do you sell other drinks besides coffee?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we offer a variety of teas, matcha, hot chocolate, sodas, and juices.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script>
+    fetch("footer.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("footer-placeholder").innerHTML = data;
+
+        // Run smart email logic AFTER footer loads
+        if (typeof setSmartEmailLink === "function") {
+          setSmartEmailLink();
+        }
+      });
+  </script>
+
+  <script src="script.js"></script>
+  <script src="load-navbar.js"></script>
+</body>
+</html>

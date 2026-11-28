@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ripple Grove Coffee – Events</title>
+  <meta name="description" content="Community socials, workshops and private bookings at Ripple Grove Coffee in Leith, Edinburgh.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,700..900,0..100&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="events-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="navbar-container"></div>
+
+  <main id="main-content">
+    <div id="events" class="page-section">
+      <div class="container">
+
+        <header class="page-header">
+          <img class="hero-logo" src="images/logo-icon-purple.png" width="72" height="72" alt="">
+          <p class="eyebrow">Events</p>
+          <h1 class="page-title">What's happening at Ripple Grove</h1>
+        </header>
+
+        <!-- TIP (Jelly & Jo): swap this for a photo from one of your events once you have one. -->
+        <figure class="photo photo--wide photo--feature">
+          <img src="images/photo-hosts.jpg" width="1600" height="900"
+               alt="Jelly and Jo grinning outside a glasshouse, one peeking over the other's shoulder">
+          <figcaption>Your hosts, Jelly &amp; Jo</figcaption>
+        </figure>
+
+        <section class="ongoing-event ripple-card" aria-labelledby="ev-weekday-socials">
+          <div class="ongoing-event-heading">
+            <p class="eyebrow">Happening now</p>
+            <h2 id="ev-weekday-socials">Weekday Social Clubs</h2>
+          </div>
+
+          <div class="ongoing-event-summary">
+            <div class="ongoing-event-info">
+              <p>
+                The below free events run on a casual drop-in basis. Come and go
+                entirely at your own pace—no pressure to arrive exactly on time
+                or stay the whole duration.
+              </p>
+            </div>
+            <div class="ongoing-event-location">
+              <strong>Weekdays<br>1500 - 1700</strong>
+            </div>
+          </div>
+
+          <ul class="social-club-list">
+            <li>
+              <span class="social-club-day">Mon</span>
+              <span><strong>Paper Craft Mondays</strong><br>Bring your current projects - scrapbook, collage, sketches, origami, zines, etc.</span>
+            </li>
+            <li>
+              <span class="social-club-day">Tue</span>
+              <span><strong>Fibre Craft Tuesdays</strong><br>Bring your current projects - knitting, crochet, cross-stitch, etc.</span>
+            </li>
+            <li>
+              <span class="social-club-day">Wed</span>
+              <span><strong>Game Wednesdays</strong><br>We have some boardgames, chessboards, card games, and dice. Feel free to bring your own games.</span>
+            </li>
+            <li>
+              <span class="social-club-day">Thu</span>
+              <span><strong>Analogue Creative Writing Thursdays</strong><br>Share your work, finish poems/short stories/scripts, or write new material.</span>
+            </li>
+            <li>
+              <span class="social-club-day">Fri</span>
+              <span><strong>Locals Social Fridays</strong><br>No pressure, no fixed activities - just good drinks and great chat. Bring a pal and make new ones.</span>
+            </li>
+          </ul>
+
+          <p class="social-club-tagline">Begin mindful. Stay playful. Leave connected.</p>
+          <div class="button-row">
+            <a href="https://www.eventbrite.co.uk/e/ripple-grove-social-club-tickets-2004183518856?aff=RGSCposter"
+               class="ripple-btn"
+               target="_blank"
+               rel="noopener noreferrer">Book a spot on Eventbrite</a>
+          </div>
+        </section>
+
+        <div class="card-grid card-grid--3">
+
+          <section class="ripple-card" aria-labelledby="ev-community">
+            <h2 id="ev-community">Community events</h2>
+            <ul class="tick-list">
+              <li>Board game sessions</li>
+              <li>Book &amp; craft clubs</li>
+              <li>Queer socials</li>
+              <li>Community socials</li>
+            </ul>
+          </section>
+
+          <section class="ripple-card" aria-labelledby="ev-workshops">
+            <h2 id="ev-workshops">Workshops</h2>
+            <ul class="tick-list">
+              <li>Latte Art 101</li>
+              <li>Coffee Brewing 101</li>
+              <li>Seasonal tastings</li>
+              <li>Creative sessions led by local makers</li>
+            </ul>
+          </section>
+
+          <section class="ripple-card" aria-labelledby="ev-private">
+            <h2 id="ev-private">Private bookings</h2>
+            <p>
+              Book the café during or after hours for your clubs, meetings, birthdays or any celebration.
+            </p>
+            <div class="button-row">
+              <a href="contact.html" class="ripple-btn">Ask about a booking</a>
+            </div>
+          </section>
+
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script>
+    fetch("footer.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("footer-placeholder").innerHTML = data;
+
+        // Run smart email logic AFTER footer loads
+        if (typeof setSmartEmailLink === "function") {
+          setSmartEmailLink();
+        }
+      });
+  </script>
+
+  <script src="script.js"></script>
+  <script src="load-navbar.js"></script>
+</body>
+</html>
